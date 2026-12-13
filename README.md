@@ -3,8 +3,7 @@
 # "When two stocks become the market: A regression discontinuity and 
 #  causal forest analysis of AI chip spillovers in Korea"
 #
-# Running this script from top to bottom reproduces every table, figure
-# and appendix exhibit in the paper.
+# Running this script from top to bottom reproduces every table, figure and appendix exhibit in the paper.
 #
 # Folder layout (root set below):
 #   data/EWY_fund.xls, data/IEMG_fund.xls   iShares fund files (Holdings and
